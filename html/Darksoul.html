@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Soul</title>
+    <link rel="stylesheet" href="../css/games.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+<body>
+    <header>
+    <nav class="navbar">
+        <div class="nav-right">
+            <div class="logo" style="font-size: 30px;font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;"><b>Gamers Gate</b></div> </div>
+        
+        <div class="search-container">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" id="searchInput" placeholder="Search games and categories...">
+            <div id="searchDropdown" class="search-dropdown">
+                </div>
+        </div>
+
+        <div class="nav-left">
+            <i class="fas fa-palette theme-icon" id="themeBtn" title="Change Theme"></i>
+            <button class="login-btn" id="authBtn"></button>        </div>
+    </nav>
+    </header>
+
+    <aside class="sidebar" id="sidebar">
+        <ul class="sidebar-list">
+            <li><i class="fas fa-home"></i> <span><a href="../index.html">Home</a></span></li>
+            <li><i class="fas fa-fire"></i> <span><a href="news.html">News </a></span></li>
+            <li><i class="fas fa-star"></i> <span><a href="favgames.html">Favorites</a></span></li>
+            <li><i class="fas fa-bolt"></i> <span><a href="aabout us .html">About Us</a></span></li>
+            <li><i class="fas fa-phone"></i> <span><a href="contactus.html">Contact Us</a></span></li>
+            </ul>
+    </aside>
+    <main class="details-container">
+    <section class="info-card">
+        <div class="info-text">
+            <nav class="breadcrumb">Game Details</nav>
+            <h1>Dark Souls 2
+            </h1>            
+            <ul class="specs-list">
+                <li><span>Developer:</span> <a href="#">Arthur</a></li>
+                <li><span>Rating:</span> 7.3 (1,418,480 votes)</li>
+                <li><span>Released:</span> March 2021</li>
+                <li><span>Technology:</span> HTML5</li>
+                <li><span>Platforms:</span> Browser, App Store</li>
+            </ul>
+        </div>
+        
+        <div class="info-image">
+            <img src="../pic/DARK SOULS-2.jpeg" alt="MarioKart8">
+        </div>
+    </section>
+
+    <section class="how-to-play-card">
+        <p>Dark Souls 2 is an IO adventure game with Action visuals...</p>
+        <h2>How to Play Dark Souls 2?</h2>
+        <p>Dark Souls 2 is famous for being one of the most unique and challenging entries in the "Souls" series. It introduces mechanics like "Agility" and "Power Stancing" that set it apart from the others.
+
+🎮 Basic Controls (PC)
+WASD: Move your character.
+
+Left-Click: Right-hand Light Attack (R1).
+
+Shift + Left-Click: Right-hand Heavy Attack (R2).
+
+Right-Click: Block with Shield (L1).
+
+Shift + Right-Click: Parry (L2).
+
+Spacebar: Dodge Roll / Backstep (Holding it while moving makes you sprint).
+
+E: Use Item (like your Estus Flask).
+
+F: Toggle Two-Handing your weapon.
+
+Shift + Scroll Wheel: Switch between equipped weapons/spells.
+
+🛡️ Core Gameplay Mechanics
+The "Hollowing" System: Every time you die, your maximum health decreases slightly (down to 50%). To restore your full health bar, you must use a Human Effigy.
+
+Agility (ADP): This is a hidden stat controlled by the Adaptability attribute. Increasing this stat makes your dodge rolls faster and gives you more "invincibility frames," meaning you won't take damage even if an enemy hits you mid-roll.
+
+Power Stance: If you have two weapons of the same type and your stats are 1.5x the requirements, you can hold F to enter a special dual-wielding stance with a completely new move set.
+
+Lifegems vs. Estus: Unlike other Souls games, your main healing source early on will be Lifegems, which heal you slowly over time. The Estus Flask starts with very few uses, so use Lifegems for minor injuries.
+
+🔥 Survival Tips for Majula and Beyond
+Talk to the Emerald Herald: She is the woman in green at the main hub (Majula). You must talk to her to level up and to get your very first Estus Flask.
+
+Burn "Sublime Bone Dust": If you find this item, burn it at the far fire in Majula to increase how much health your Estus Flask restores.
+
+The Ring of Binding: Early in the game (Heide's Tower of Flame), you can find a ring that prevents your health from dropping below 75% when you are Hollow. It is a life-saver for new players!
+
+Don't Pull the Lever: You will eventually see a hallway filled with messages saying "Don't pull the lever." Trust them—unless you want a very powerful assassin chasing you for the rest of the game.</p>
+        <h3>Game Modes</h3>
+        <ul>
+            <li><strong>Single Player Modes</strong> Grand Prix: The classic "Campaign" mode where you race through a series of tracks to win a trophy.<br>
+
+Time Trials: A solo mode where the goal is to beat your own best time or a "ghost" of another player's run.<br>
+
+Practice/Training: A sandbox mode where players can test controls and learn the map without any pressure.</li>
+            <li><strong>Multiplayer Modes</strong> Versus (VS): A standard race or match where players compete directly against each other to reach the finish line or get the most points.<br>
+
+Battle Mode: Instead of racing, players use items to pop each other's balloons or drain their health in a closed arena.<br>
+
+Co-op: Players work together on the same team to achieve a goal, like defeating a boss or surviving waves of enemies.</li>
+        </ul>
+    </section>
+</main>
+<script>
+  const allGames = [
+    { name: "Mario Kart 8", img: "../pic/MarioKart8.jpg", link: "mario.html" }, 
+    { name: "Moto X3M", img: "../pic/MotoX3M.jpg", link: "moto.html" },
+    { name: "Minicraft 2", img: "../pic/Minicraft2.jpg", link: "minicraft.html" },
+    { name: "Sonic Mania", img: "../pic/SonicMania.jpg", link: "sonic.html" },
+    { name: "Bloxd.io", img: "../pic/Bloxd.io.jpg", link: "bloxd.html" },
+    { name: "Pupg", img: "../pic/pupg.jpeg", link: "bubg.html" },
+    { name: "Elden Ring", img: "../pic/elden.jpeg", link: "elden.html" },
+    { name: "Hollow Knight", img: "../pic/HOLLOWKNIGHT.jpeg", link: "hollow.html" },
+    { name: "Hogwarts Legacy", img: "../pic/HOGWARTSLEGACY.jpeg", link: "hogwarts.html" },
+    { name: "Spiderman Remstered", img: "../pic/SPIDERMAN.jpeg", link: "spiderman.html" },
+    { name: "Minecraft", img: "../pic/MINECRAFT.jpeg", link: "minecraft.html" },
+    { name: "Dark Souls 2", img: "../pic/DARK SOULS-2.jpeg", link: "Darksoul.html" },
+    { name: "GTA V", img: "../pic/GTA V.jpeg", link: "GTA.html" },
+    { name: "Call Of Duty", img: "../pic/CALL OF DUTY.jpeg", link: "call.html" },
+    { name: "THE SIMS-4", img: "../pic/THE SIMS-4.jpeg", link: "The.html" },
+];
+
+const themeBtn = document.getElementById('themeBtn');
+
+function applySavedTheme() {
+    const savedTheme = localStorage.getItem('theme');
+
+    if (savedTheme === 'light') {
+        document.body.classList.add('light-theme');
+        if (themeBtn) themeBtn.classList.replace('fa-palette', 'fa-moon');
+    } else {
+        document.body.classList.remove('light-theme');
+        if (themeBtn) themeBtn.classList.replace('fa-moon', 'fa-palette');
+    }
+}
+
+document.addEventListener("DOMContentLoaded", applySavedTheme);
+
+if (themeBtn) {
+    themeBtn.addEventListener('click', () => {
+
+        document.body.classList.toggle('light-theme');
+
+        if (document.body.classList.contains('light-theme')) {
+            localStorage.setItem('theme', 'light');
+            themeBtn.classList.replace('fa-palette', 'fa-moon');
+        } else {
+            localStorage.setItem('theme', 'dark');
+            themeBtn.classList.replace('fa-moon', 'fa-palette');
+        }
+    });
+}
+
+function loadGames() {
+    const gamesGrid = document.getElementById('gamesGrid');
+    if (!gamesGrid) return; 
+
+    gamesGrid.innerHTML = ''; 
+    allGames.forEach(game => {
+        const gameCard = `
+            <a href="${game.link}" style="text-decoration: none; color: inherit;">
+                <div class="game-card">
+                    <img src="${game.img}" alt="${game.name}">
+                    <h4>${game.name}</h4>
+                </div>
+            </a>
+        `;
+        gamesGrid.innerHTML += gameCard;
+    });
+}
+
+const searchInput = document.getElementById('searchInput');
+const searchDropdown = document.getElementById('searchDropdown');
+
+if (searchInput && searchDropdown) {
+    searchInput.addEventListener('input', (e) => {
+        const value = e.target.value.toLowerCase();
+        searchDropdown.innerHTML = ''; 
+
+        if (value.length > 0) {
+            const filteredGames = allGames.filter(game => 
+                game.name.toLowerCase().startsWith(value)
+            );
+
+            if (filteredGames.length > 0) {
+                searchDropdown.style.display = 'block';
+                filteredGames.forEach(game => {
+                    const div = document.createElement('div');
+                    div.className = 'search-item';
+                    div.innerHTML = `
+                        <a href="${game.link}" style="text-decoration: none; color: inherit; display: flex; align-items: center; width: 100%; padding: 5px;">
+                            <img src="${game.img}" style="width: 30px; height: 30px; object-fit: cover; margin-left:10px; border-radius:4px;">
+                            <span>${game.name}</span>
+                        </a>
+                    `;
+                    searchDropdown.appendChild(div);
+                });
+            } else {
+                searchDropdown.style.display = 'none';
+            }
+        } else {
+            searchDropdown.style.display = 'none';
+        }
+    });
+
+    document.addEventListener('click', (e) => {
+        if (!searchInput.contains(e.target)) {
+            searchDropdown.style.display = 'none';
+        }
+    });
+}
+
+applySavedTheme(); 
+loadGames();      
+document.addEventListener("DOMContentLoaded", function () {
+
+    const authBtn = document.getElementById("authBtn");
+
+    let user = localStorage.getItem("loggedInUser");
+
+    if (user) {
+        authBtn.innerText = "Logout";
+
+        authBtn.onclick = function () {
+            localStorage.removeItem("loggedInUser");
+            window.location.href = "signup.html";
+        };
+
+    } 
+    else {
+        authBtn.innerText = "Log in / Sign up";
+
+        authBtn.onclick = function () {
+            window.location.href = "signup.html";
+        };
+    }
+
+});
+</script>
+</body>
+</html>
