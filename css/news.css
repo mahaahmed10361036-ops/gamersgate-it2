@@ -46,7 +46,6 @@
     padding: 7px;
 }
 .news section {
-    margin: 0 20px 20px 20%;
     grid-area: main;
     padding: 20px;
     border-right: 1px solid var(--lace);
@@ -430,7 +429,6 @@ body{
     color: var(--text-color);
 }
 .video-section{
-    margin-top: 300px;
     text-align: center;
     margin-left:40px;
     transform: translate(-80px, 60px);
